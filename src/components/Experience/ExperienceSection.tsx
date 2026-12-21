@@ -43,7 +43,7 @@ export default function Experience() {
                         <span className="font-mono inline-block px-3 py-1.5 text-xs font-black tracking-wider uppercase bg-foreground text-background border-2 border-foreground mb-4 select-none">
                             My Path
                         </span>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-foreground select-none uppercase">
+                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-foreground select-none uppercase font-mono">
                             Experience
                         </h2>
                         <div className="w-16 h-2 bg-foreground mx-auto mt-3 mb-4" />

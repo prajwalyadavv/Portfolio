@@ -2,6 +2,7 @@ import About from '@/components/About/AboutSection'
 import Experience from '@/components/Experience/ExperienceSection'
 import Home from '@/components/Home/HomeSection'
 import NavigationBar from '@/components/NavBar/NavigationBar'
+import Projects from '@/components/Projects/ProjectSection'
 import Skills from './components/Skills/SkillsSection'
 import { ThemeProvider } from '@/components/theme-provider'
 
@@ -14,6 +15,7 @@ function App() {
         <About />
         <Skills />
         <Experience />
+        <Projects />
       </main>
     </ThemeProvider>
   )
