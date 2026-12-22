@@ -9,7 +9,7 @@ const projects: ProjectCardProps[] = [
         technologies: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Tailwind CSS', "JWT auth", "Chart.js"],
         githubLink: 'https://github.com/prajwalyadavv/StockHub',
         liveLink: 'https://stockhub-trading.vercel.app/',
-        image: '/StockHub.png',
+        image: '/StockHub.webp',
     },
     {
         title: 'TripNest',
@@ -18,7 +18,7 @@ const projects: ProjectCardProps[] = [
         technologies: ['Node.js', 'Express.js', 'MongoDB', "Tailwind CSS", "Passport.js", "Joi", "MVC architecture"],
         githubLink: 'https://github.com/prajwalyadavv/TripNest',
         liveLink: 'https://tripnest-u5iu.onrender.com/',
-        image: '/TripNest.png',
+        image: '/TripNest.webp',
     },
     // {
     //     title: 'UdaanSetu.AI',

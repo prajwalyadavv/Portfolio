@@ -40,11 +40,11 @@ const educationJourney: EducationCardProps[] = [
   },
 ]
 
-const quickStats = [
-  { value: 'FULL-STACK', label: 'WEB DEV' },
-  { value: 'AI & DS', label: 'SPECIALISATION' },
-  { value: '2+', label: 'Years Coding' },
-]
+// const quickStats = [
+//   { value: 'FULL-STACK', label: 'WEB DEV' },
+//   { value: 'AI & DS', label: 'SPECIALISATION' },
+//   { value: '2+', label: 'Years Coding' },
+// ]
 
 export default function About() {
   return (

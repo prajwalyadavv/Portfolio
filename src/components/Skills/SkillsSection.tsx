@@ -17,10 +17,10 @@ import {
     Prisma,
     Python,
     React,
-    Shadcnui,
-    Supabase,
+    // Shadcnui,
+    // Supabase,
     TailwindCSS,
-    TanStack,
+    // TanStack,
     TypeScript,
 } from '@/components/ui/DevIcons'
 import FadeIn from '@/components/ui/FadeIn'

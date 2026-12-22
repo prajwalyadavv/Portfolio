@@ -1,10 +1,11 @@
 import { useRef, useState } from 'react'
-import { FaCheck, FaGithub, FaKaggle, FaLinkedin, FaTerminal } from 'react-icons/fa'
+import { FaCheck, FaGithub, FaLinkedin, FaTerminal } from 'react-icons/fa'
 import { MdContentCopy, MdEmail } from 'react-icons/md'
 import FadeIn from '@/components/ui/FadeIn'
 import { cn } from '@/lib/utils'
 
 const EMAIL = 'prajwalyadav7043@gmail.com'
+const CURRENT_YEAR = new Date().getFullYear()
 
 export default function Contact() {
     const [copied, setCopied] = useState(false)
@@ -132,7 +133,7 @@ export default function Contact() {
 
                 {/* Footer */}
                 <footer className="mt-24 text-center font-mono text-xs sm:text-sm font-black border-t-4 border-foreground pt-8 select-none text-muted-foreground uppercase tracking-wider">
-                    <p>Copyright &copy; {new Date().getFullYear()} Prajwal Yadav. All rights reserved.</p>
+                    <p>Copyright &copy; {CURRENT_YEAR} Prajwal Yadav. All rights reserved.</p>
                 </footer>
             </div>
         </section>
