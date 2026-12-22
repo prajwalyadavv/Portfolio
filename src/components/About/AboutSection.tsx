@@ -48,7 +48,7 @@ const quickStats = [
 
 export default function About() {
   return (
-    <section id="about" className="md:py-24 py-12 w-full border-b-4 border-foreground">
+    <section id="about" className="py-20 md:py-32 w-full border-b-4 border-foreground">
       {/* About Me Top Grid */}
       <div className="max-w-6xl mx-auto px-6 sm:px-10">
         <FadeIn>

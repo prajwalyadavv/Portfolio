@@ -1,4 +1,5 @@
 import About from '@/components/About/AboutSection'
+import Contact from '@/components/Contact/ContactSection'
 import Experience from '@/components/Experience/ExperienceSection'
 import Home from '@/components/Home/HomeSection'
 import NavigationBar from '@/components/NavBar/NavigationBar'
@@ -16,6 +17,7 @@ function App() {
         <Skills />
         <Experience />
         <Projects />
+        <Contact />
       </main>
     </ThemeProvider>
   )

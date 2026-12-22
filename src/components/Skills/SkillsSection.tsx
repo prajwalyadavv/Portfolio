@@ -87,7 +87,7 @@ const categories: SkillCategory[] = [
 
 export default function Skills() {
     return (
-        <section id="skills" className="md:py-24 py-12 w-full border-b-4 border-foreground">
+        <section id="skills" className="py-20 md:py-32 w-full border-b-4 border-foreground">
             <div className="max-w-6xl mx-auto px-6 sm:px-10">
                 <FadeIn>
                     <div className="text-center mb-20">

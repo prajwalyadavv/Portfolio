@@ -5,8 +5,7 @@ const projects: ProjectCardProps[] = [
     {
         title: 'StockHub',
         description:
-            'A full-stack MERN stock trading & portfolio dashboard featuring real-time tracking, holdings management, order history, and secure authentication.',
-        // TODO: Update the description & technologies above if StockHub is inventory/warehouse management or uses different tools!
+            'A full-stack stock trading & portfolio dashboard platform featuring real-time tracking, holdings management, order history, and secure authentication.',
         technologies: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Tailwind CSS', "JWT auth", "Chart.js"],
         githubLink: 'https://github.com/prajwalyadavv/StockHub',
         liveLink: 'https://stockhub-trading.vercel.app/',
@@ -34,7 +33,7 @@ const projects: ProjectCardProps[] = [
 
 export default function Projects() {
     return (
-        <section id="projects" className="md:py-24 py-12 w-full border-b-4 border-foreground">
+        <section id="projects" className="py-20 md:py-32 w-full border-b-4 border-foreground">
             <div className="max-w-6xl mx-auto px-6 sm:px-10">
                 <FadeIn>
                     <div className="text-center mb-20">
