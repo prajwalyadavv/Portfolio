@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import About from '@/components/About/AboutSection'
 import Contact from '@/components/Contact/ContactSection'
 import Experience from '@/components/Experience/ExperienceSection'
@@ -19,6 +21,8 @@ function App() {
         <Projects />
         <Contact />
       </main>
+      <Analytics />
+      <SpeedInsights />
     </ThemeProvider>
   )
 }
