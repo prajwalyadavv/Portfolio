@@ -6,7 +6,7 @@ const educationJourney: EducationCardProps[] = [
     year: '2025 — Present',
     title: 'Artificial Intelligence and Data Science',
     institution: {
-      name: 'Government Engineerin College, Rajkot',
+      name: 'Government Engineering College, Rajkot',
       link: 'https://gecrajkot.ac.in/',
       tooltipDescription:
         'A premier government engineering college in Gujarat affiliated with GTU, known for its meritorious students and strong engineering foundation.',
